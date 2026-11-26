@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">USIU Seat Booking</string>
+    <string name="title_auth">USIU Library Seat Booking</string>
+    <string name="subtitle_auth">Smart Study Space Reservation System</string>
+    
+    <string name="nav_seats">Explore Seats</string>
+    <string name="nav_bookings">My Bookings</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_admin_occupancy">Occupancy Monitor</string>
+    <string name="nav_admin_reservations">Reservations</string>
+    <string name="nav_admin_reports">Usage Reports</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Official USIU Ribbon Emblem Symbol -->
+    <!-- Top Navy Wedge / Fold -->
+    <path
+        android:fillColor="#1E1B4B"
+        android:pathData="M 14,8 L 84,24 C 87,25 89,28 89,32 L 89,66 Z" />
+
+    <!-- Bottom Vibrant Yellow Ribbon Fold -->
+    <path
+        android:fillColor="#FFC700"
+        android:pathData="M 14,92 C 14,96 17,98 21,96 L 82,62 C 86,60 89,56 89,51 L 89,26 L 14,64 Z" />
+
+    <!-- Inverted Triangle / Accent Cut (Deeper Gold Shade for 3D Ribbon depth) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M 14,64 L 89,26 L 89,70 C 89,76 85,80 80,83 L 21,96 C 15,98 14,94 14,89 Z" />
+
+</vector>

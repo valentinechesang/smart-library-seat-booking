@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SeatBooking" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- USIU Official Palette -->
+        <item name="colorPrimary">@color/usiu_navy</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/usiu_navy_light</item>
+        <item name="colorOnPrimaryContainer">#FFFFFF</item>
+        <item name="colorSecondary">@color/usiu_yellow</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:statusBarColor">@color/usiu_navy</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+    </style>
+
+    <style name="Theme.SeatBooking" parent="Base.Theme.SeatBooking" />
+
+    <style name="BottomNavTextStyle" parent="TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">true</item>
+    </style>
+</resources>

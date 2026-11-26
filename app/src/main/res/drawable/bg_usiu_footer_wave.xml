@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Bottom Yellow Wave Layer -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFC700" />
+            <corners
+                android:topLeftRadius="40dp"
+                android:topRightRadius="0dp" />
+        </shape>
+    </item>
+
+    <!-- Top Navy Curve Layer -->
+    <item android:bottom="14dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#1E1B4B" />
+            <corners
+                android:topLeftRadius="0dp"
+                android:topRightRadius="60dp" />
+        </shape>
+    </item>
+</layer-list>
